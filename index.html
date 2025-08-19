@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Margin vs Padding</title>
+  <style>
+    body {
+      background-color: #2c4d4a; /* фон */
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      background: #4b1f1f;
+      color: white;
+      padding: 10px 20px;
+      display: inline-block;
+      margin: 20px auto;
+    }
+
+    .container {
+      border: 8px solid red; /* margin tashqarisi */
+      background: black;
+      padding: 20px;
+      margin: 30px auto;
+      width: 80%;
+    }
+
+    .box {
+      background: #42f5d4; /* yashil fon */
+      padding: 15px;
+      margin: 20px 0;
+    }
+
+    .box b {
+      display: block;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <center><h1>Margin vs Padding</h1></center>
+
+  <div class="container">
+    <div class="box">
+      <b>Model qismlarining tasvifi:</b>
+      Content - blokning kontenti yani matn va rasmlar joylashadigan qismi. <br>
+      Padding - Content atrofidagi sohani tozalovchi shaffof qism. <br>
+      Border - Content va Padding atrofidagi hoshiya. <br>
+      Margin - Border atrofidagi sohani tozalovchi shaffof qism.
+    </div>
+
+    <div class="box">
+      <b>Model qismlarining tasvifi:</b>
+      Content - blokning kontenti yani matn va rasmlar joylashadigan qismi. <br>
+      Padding - Content atrofidagi sohani tozalovchi shaffof qism. <br>
+      Border - Content va Padding atrofidagi hoshiya. <br>
+      Margin - Border atrofidagi sohani tozalovchi shaffof qism.
+    </div>
+  </div>
+</body>
+</html>
